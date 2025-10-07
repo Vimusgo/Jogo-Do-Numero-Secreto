@@ -1,0 +1,1 @@
+Essa foi a primeira aula que eu tive com JS, nesse projeto eles forneceram o html e deram a aula sobre os primeiros passo para começar um jogo de adivinhar o número secreto. A aula foi muito boa e eu considerei como um protótipo da segunda aula que é o projeto principal desse repositório.
